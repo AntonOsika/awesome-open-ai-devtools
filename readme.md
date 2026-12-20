@@ -16,6 +16,7 @@ A list of open source AI devtools
 - [gpt-migrate](https://github.com/joshpxyne/gpt-migrate)
 - [MetaGPT](https://github.com/geekan/MetaGPT)
 - [AutoPR](https://github.com/irgolic/AutoPR)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 
